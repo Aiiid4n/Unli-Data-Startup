@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/anale/Desktop/Unli-Data-Startup",
+  "configFile": null,
+  "mode": "development",
+  "pid": 20216,
+  "startTime": "win32:639325044131878073",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
